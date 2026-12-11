@@ -1,0 +1,6 @@
+@TasksssAPI_HostAddress = http://localhost:5012
+
+GET {{TasksssAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

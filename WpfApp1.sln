@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfAppTasks", "WpfApp1\WpfAppTasks.csproj", "{1CA85D45-D0ED-4D71-BA80-60C1E61B4944}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TasksssAPI", "TasksssAPI\TasksssAPI.csproj", "{644EB8B0-91D6-467B-B037-18A5F9DFEDFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CA85D45-D0ED-4D71-BA80-60C1E61B4944}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CA85D45-D0ED-4D71-BA80-60C1E61B4944}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CA85D45-D0ED-4D71-BA80-60C1E61B4944}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CA85D45-D0ED-4D71-BA80-60C1E61B4944}.Release|Any CPU.Build.0 = Release|Any CPU
+		{644EB8B0-91D6-467B-B037-18A5F9DFEDFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{644EB8B0-91D6-467B-B037-18A5F9DFEDFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{644EB8B0-91D6-467B-B037-18A5F9DFEDFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{644EB8B0-91D6-467B-B037-18A5F9DFEDFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {336D4EF6-110B-41E4-9856-FA4C7863E468}
+	EndGlobalSection
+EndGlobal
